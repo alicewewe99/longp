@@ -1,0 +1,6 @@
+{
+  "name": "花栗鼠森林長圖工坊",
+  "description": "可愛花栗鼠動態風格的長圖片拼接工坊，支援拖曳排序、間距與背景色自訂、多倍解析度無損輸出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

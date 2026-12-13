@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Fraunces", "Noto Sans TC", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf4e8;
+    color: #241e1a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Textured cold-press watercolor paper with subtle folk ochre & starry indigo flecks */
+.folk-paper-bg {
+  background-color: #faf4e8;
+  background-image:
+    radial-gradient(rgba(185, 56, 41, 0.06) 1.25px, transparent 1.25px),
+    radial-gradient(rgba(30, 58, 95, 0.06) 1.25px, transparent 1.25px),
+    radial-gradient(rgba(198, 139, 44, 0.08) 1px, transparent 1px);
+  background-size: 56px 56px, 84px 84px, 40px 40px;
+  background-position: 0 0, 28px 28px, 14px 36px;
+}
+
+.preview-checker-bg {
+  background-color: #f3ecdd;
+  background-image:
+    linear-gradient(45deg, rgba(168, 152, 128, 0.13) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(168, 152, 128, 0.13) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(168, 152, 128, 0.13) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(168, 152, 128, 0.13) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+.font-display-story {
+  font-family: var(--font-display);
+}
+
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 3.6s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-float {
+    animation: none;
+  }
+}
